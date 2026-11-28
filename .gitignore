@@ -1,0 +1,18 @@
+# ---- 编译产物 ----
+*.exe
+*.o
+*.obj
+*.out
+
+# ---- 备份目录（旧版本副本，不参与版本控制）----
+_backup_before_restyle/
+
+# ---- 本机工具，不属于作业内容 ----
+fix-github-hosts.ps1
+
+# ---- 编辑器 ----
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
